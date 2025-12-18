@@ -1,0 +1,680 @@
+{
+  "session_id": "DRIVER_20251218_091956",
+  "driver_id": "DRIVER_001",
+  "started_at": "2025-12-18T09:19:56.222563",
+  "active": true,
+  "events": [
+    {
+      "ts": "2025-12-18T09:21:39.547158",
+      "type": "alert",
+      "payload": {
+        "ear": 0.14211891557468054,
+        "mar": 0.009657891701524784,
+        "perclos": 0.8333333333333334,
+        "drowsy_score": 1.4166666666666667,
+        "drowsy": true,
+        "yawn": false,
+        "blink": true,
+        "alcohol_detected": false
+      }
+    },
+    {
+      "ts": "2025-12-18T09:21:40.597007",
+      "type": "alert",
+      "payload": {
+        "ear": 0.11170100246663117,
+        "mar": 0.009412920248061517,
+        "perclos": 0.8666666666666667,
+        "drowsy_score": 1.4333333333333333,
+        "drowsy": true,
+        "yawn": false,
+        "blink": true,
+        "alcohol_detected": false
+      }
+    },
+    {
+      "ts": "2025-12-18T09:21:41.648539",
+      "type": "alert",
+      "payload": {
+        "ear": 0.14884204232356268,
+        "mar": 0.0061315445837016,
+        "perclos": 0.9,
+        "drowsy_score": 1.45,
+        "drowsy": true,
+        "yawn": false,
+        "blink": true,
+        "alcohol_detected": false
+      }
+    },
+    {
+      "ts": "2025-12-18T09:21:42.737292",
+      "type": "alert",
+      "payload": {
+        "ear": 0.21784663025062947,
+        "mar": 0.0076008508878235145,
+        "perclos": 0.9,
+        "drowsy_score": 1.45,
+        "drowsy": true,
+        "yawn": false,
+        "blink": false,
+        "alcohol_detected": false
+      }
+    },
+    {
+      "ts": "2025-12-18T09:21:43.845860",
+      "type": "alert",
+      "payload": {
+        "ear": 0.2550850026992337,
+        "mar": 0.0015815263606598576,
+        "perclos": 0.9,
+        "drowsy_score": 1.45,
+        "drowsy": true,
+        "yawn": false,
+        "blink": false,
+        "alcohol_detected": false
+      }
+    },
+    {
+      "ts": "2025-12-18T09:21:44.893562",
+      "type": "alert",
+      "payload": {
+        "ear": 0.26645951676835494,
+        "mar": 0.007584496209374736,
+        "perclos": 0.9,
+        "drowsy_score": 1.45,
+        "drowsy": true,
+        "yawn": false,
+        "blink": false,
+        "alcohol_detected": false
+      }
+    },
+    {
+      "ts": "2025-12-18T09:21:45.942396",
+      "type": "alert",
+      "payload": {
+        "ear": 0.30569355883436844,
+        "mar": 0.013807845915859585,
+        "perclos": 0.8666666666666667,
+        "drowsy_score": 1.4333333333333333,
+        "drowsy": true,
+        "yawn": false,
+        "blink": false,
+        "alcohol_detected": false
+      }
+    },
+    {
+      "ts": "2025-12-18T09:21:46.991176",
+      "type": "alert",
+      "payload": {
+        "ear": 0.3135974694513224,
+        "mar": 0.014103489307503233,
+        "perclos": 0.8333333333333334,
+        "drowsy_score": 1.4166666666666667,
+        "drowsy": true,
+        "yawn": false,
+        "blink": false,
+        "alcohol_detected": false
+      }
+    },
+    {
+      "ts": "2025-12-18T09:21:50.061855",
+      "type": "alert",
+      "payload": {
+        "ear": 0.32818905044502417,
+        "mar": 0.6347090425252525,
+        "perclos": 0.0,
+        "drowsy_score": 0.0,
+        "drowsy": false,
+        "yawn": true,
+        "blink": false,
+        "alcohol_detected": false
+      }
+    },
+    {
+      "ts": "2025-12-18T09:21:51.110891",
+      "type": "alert",
+      "payload": {
+        "ear": 0.28185302925878886,
+        "mar": 0.7107856609828589,
+        "perclos": 0.0,
+        "drowsy_score": 0.0,
+        "drowsy": false,
+        "yawn": true,
+        "blink": false,
+        "alcohol_detected": false
+      }
+    },
+    {
+      "ts": "2025-12-18T09:21:52.156832",
+      "type": "alert",
+      "payload": {
+        "ear": 0.26211164807082765,
+        "mar": 0.9348094155844714,
+        "perclos": 0.0,
+        "drowsy_score": 0.0,
+        "drowsy": false,
+        "yawn": true,
+        "blink": false,
+        "alcohol_detected": false
+      }
+    },
+    {
+      "ts": "2025-12-18T09:21:53.205006",
+      "type": "alert",
+      "payload": {
+        "ear": 0.3002126998219114,
+        "mar": 0.7306501058536574,
+        "perclos": 0.0,
+        "drowsy_score": 0.0,
+        "drowsy": false,
+        "yawn": true,
+        "blink": false,
+        "alcohol_detected": false
+      }
+    },
+    {
+      "ts": "2025-12-18T09:21:54.291255",
+      "type": "alert",
+      "payload": {
+        "ear": 0.24887317458626243,
+        "mar": 0.8026416400987035,
+        "perclos": 0.0,
+        "drowsy_score": 0.0,
+        "drowsy": false,
+        "yawn": true,
+        "blink": false,
+        "alcohol_detected": false
+      }
+    },
+    {
+      "ts": "2025-12-18T09:21:55.392899",
+      "type": "alert",
+      "payload": {
+        "ear": 0.2398555619686347,
+        "mar": 0.934507136780385,
+        "perclos": 0.0,
+        "drowsy_score": 0.0,
+        "drowsy": false,
+        "yawn": true,
+        "blink": false,
+        "alcohol_detected": false
+      }
+    },
+    {
+      "ts": "2025-12-18T09:21:56.441369",
+      "type": "alert",
+      "payload": {
+        "ear": 0.24872287495141593,
+        "mar": 0.8315430406782801,
+        "perclos": 0.0,
+        "drowsy_score": 0.0,
+        "drowsy": false,
+        "yawn": true,
+        "blink": false,
+        "alcohol_detected": false
+      }
+    },
+    {
+      "ts": "2025-12-18T09:22:10.612611",
+      "type": "alert",
+      "payload": {
+        "ear": 0.08980617137535983,
+        "mar": 0.003078705530290169,
+        "perclos": 0.8333333333333334,
+        "drowsy_score": 1.4166666666666667,
+        "drowsy": true,
+        "yawn": false,
+        "blink": true,
+        "alcohol_detected": false
+      }
+    },
+    {
+      "ts": "2025-12-18T09:22:11.712924",
+      "type": "alert",
+      "payload": {
+        "ear": 0.07612123388819869,
+        "mar": 0.005055354222842962,
+        "perclos": 0.8666666666666667,
+        "drowsy_score": 1.4333333333333333,
+        "drowsy": true,
+        "yawn": false,
+        "blink": true,
+        "alcohol_detected": false
+      }
+    },
+    {
+      "ts": "2025-12-18T09:22:12.814776",
+      "type": "alert",
+      "payload": {
+        "ear": 0.08322368730474529,
+        "mar": 0.0052751474501296905,
+        "perclos": 0.9,
+        "drowsy_score": 1.45,
+        "drowsy": true,
+        "yawn": false,
+        "blink": true,
+        "alcohol_detected": false
+      }
+    },
+    {
+      "ts": "2025-12-18T09:22:13.911514",
+      "type": "alert",
+      "payload": {
+        "ear": 0.07551075626633909,
+        "mar": 0.005580221766649298,
+        "perclos": 0.9333333333333333,
+        "drowsy_score": 1.4666666666666668,
+        "drowsy": true,
+        "yawn": false,
+        "blink": true,
+        "alcohol_detected": false
+      }
+    },
+    {
+      "ts": "2025-12-18T09:22:14.962976",
+      "type": "alert",
+      "payload": {
+        "ear": 0.05510507388041985,
+        "mar": 0.0067972763786285,
+        "perclos": 0.9666666666666667,
+        "drowsy_score": 1.4833333333333334,
+        "drowsy": true,
+        "yawn": false,
+        "blink": true,
+        "alcohol_detected": false
+      }
+    },
+    {
+      "ts": "2025-12-18T09:22:16.012482",
+      "type": "alert",
+      "payload": {
+        "ear": 0.11469397406680303,
+        "mar": 0.005278509739510789,
+        "perclos": 1.0,
+        "drowsy_score": 1.5,
+        "drowsy": true,
+        "yawn": false,
+        "blink": true,
+        "alcohol_detected": false
+      }
+    },
+    {
+      "ts": "2025-12-18T09:22:17.060917",
+      "type": "alert",
+      "payload": {
+        "ear": 0.18566941760452957,
+        "mar": 0.0037740639574052456,
+        "perclos": 0.9666666666666667,
+        "drowsy_score": 1.4833333333333334,
+        "drowsy": true,
+        "yawn": false,
+        "blink": false,
+        "alcohol_detected": false
+      }
+    },
+    {
+      "ts": "2025-12-18T09:22:18.111559",
+      "type": "alert",
+      "payload": {
+        "ear": 0.25538873543056684,
+        "mar": 0.004063840841724242,
+        "perclos": 0.9333333333333333,
+        "drowsy_score": 1.4666666666666668,
+        "drowsy": true,
+        "yawn": false,
+        "blink": false,
+        "alcohol_detected": false
+      }
+    },
+    {
+      "ts": "2025-12-18T09:22:19.159544",
+      "type": "alert",
+      "payload": {
+        "ear": 0.25425494590927544,
+        "mar": 0.004389265562366963,
+        "perclos": 0.9,
+        "drowsy_score": 1.45,
+        "drowsy": true,
+        "yawn": false,
+        "blink": false,
+        "alcohol_detected": false
+      }
+    },
+    {
+      "ts": "2025-12-18T09:22:20.210898",
+      "type": "alert",
+      "payload": {
+        "ear": 0.2702588031927618,
+        "mar": 0.003303028986061501,
+        "perclos": 0.8666666666666667,
+        "drowsy_score": 1.4333333333333333,
+        "drowsy": true,
+        "yawn": false,
+        "blink": false,
+        "alcohol_detected": false
+      }
+    },
+    {
+      "ts": "2025-12-18T09:22:21.260190",
+      "type": "alert",
+      "payload": {
+        "ear": 0.10332538857357426,
+        "mar": 0.003292014246056201,
+        "perclos": 0.8666666666666667,
+        "drowsy_score": 1.4333333333333333,
+        "drowsy": true,
+        "yawn": false,
+        "blink": true,
+        "alcohol_detected": false
+      }
+    },
+    {
+      "ts": "2025-12-18T09:22:22.309241",
+      "type": "alert",
+      "payload": {
+        "ear": 0.2792464869901059,
+        "mar": 0.0042036613300989786,
+        "perclos": 0.8333333333333334,
+        "drowsy_score": 1.4166666666666667,
+        "drowsy": true,
+        "yawn": false,
+        "blink": false,
+        "alcohol_detected": false
+      }
+    },
+    {
+      "ts": "2025-12-18T09:22:58.347580",
+      "type": "alert",
+      "payload": {
+        "ear": 0.09965066377071319,
+        "mar": 0.0066194436056726735,
+        "perclos": 0.8333333333333334,
+        "drowsy_score": 1.4166666666666667,
+        "drowsy": true,
+        "yawn": false,
+        "blink": true,
+        "alcohol_detected": false
+      }
+    },
+    {
+      "ts": "2025-12-18T09:22:59.398908",
+      "type": "alert",
+      "payload": {
+        "ear": 0.09772948227506814,
+        "mar": 0.0014315559939484333,
+        "perclos": 0.8666666666666667,
+        "drowsy_score": 1.4333333333333333,
+        "drowsy": true,
+        "yawn": false,
+        "blink": true,
+        "alcohol_detected": false
+      }
+    },
+    {
+      "ts": "2025-12-18T09:23:00.467565",
+      "type": "alert",
+      "payload": {
+        "ear": 0.11416867526933303,
+        "mar": 0.004134922336549594,
+        "perclos": 0.9,
+        "drowsy_score": 1.45,
+        "drowsy": true,
+        "yawn": false,
+        "blink": true,
+        "alcohol_detected": false
+      }
+    },
+    {
+      "ts": "2025-12-18T09:23:01.562809",
+      "type": "alert",
+      "payload": {
+        "ear": 0.24894943267507996,
+        "mar": 0.009172406791172451,
+        "perclos": 0.9,
+        "drowsy_score": 1.45,
+        "drowsy": true,
+        "yawn": false,
+        "blink": false,
+        "alcohol_detected": false
+      }
+    },
+    {
+      "ts": "2025-12-18T09:23:02.669493",
+      "type": "alert",
+      "payload": {
+        "ear": 0.26151539777098914,
+        "mar": 0.008146244363255,
+        "perclos": 0.8666666666666667,
+        "drowsy_score": 1.4333333333333333,
+        "drowsy": true,
+        "yawn": false,
+        "blink": false,
+        "alcohol_detected": false
+      }
+    },
+    {
+      "ts": "2025-12-18T09:23:03.719129",
+      "type": "alert",
+      "payload": {
+        "ear": 0.25274374016949575,
+        "mar": 0.002087062308484272,
+        "perclos": 0.8666666666666667,
+        "drowsy_score": 1.4333333333333333,
+        "drowsy": true,
+        "yawn": false,
+        "blink": false,
+        "alcohol_detected": false
+      }
+    },
+    {
+      "ts": "2025-12-18T09:23:04.770129",
+      "type": "alert",
+      "payload": {
+        "ear": 0.27051207600510063,
+        "mar": 0.013807364239906961,
+        "perclos": 0.8666666666666667,
+        "drowsy_score": 1.4333333333333333,
+        "drowsy": true,
+        "yawn": false,
+        "blink": false,
+        "alcohol_detected": false
+      }
+    },
+    {
+      "ts": "2025-12-18T09:23:05.818928",
+      "type": "alert",
+      "payload": {
+        "ear": 0.28729033576202195,
+        "mar": 0.007399819575716952,
+        "perclos": 0.8333333333333334,
+        "drowsy_score": 1.4166666666666667,
+        "drowsy": true,
+        "yawn": false,
+        "blink": false,
+        "alcohol_detected": false
+      }
+    },
+    {
+      "ts": "2025-12-18T09:23:07.553558",
+      "type": "alert",
+      "payload": {
+        "ear": 0.2757758796603409,
+        "mar": 0.7120492621931193,
+        "perclos": 0.3,
+        "drowsy_score": 0.15,
+        "drowsy": false,
+        "yawn": true,
+        "blink": false,
+        "alcohol_detected": false
+      }
+    },
+    {
+      "ts": "2025-12-18T09:23:08.605219",
+      "type": "alert",
+      "payload": {
+        "ear": 0.26724116143457083,
+        "mar": 0.7468711355699974,
+        "perclos": 0.26666666666666666,
+        "drowsy_score": 0.13333333333333333,
+        "drowsy": false,
+        "yawn": true,
+        "blink": false,
+        "alcohol_detected": false
+      }
+    },
+    {
+      "ts": "2025-12-18T09:23:09.656338",
+      "type": "alert",
+      "payload": {
+        "ear": 0.17036940472335532,
+        "mar": 1.021177281521588,
+        "perclos": 0.26666666666666666,
+        "drowsy_score": 0.13333333333333333,
+        "drowsy": false,
+        "yawn": true,
+        "blink": true,
+        "alcohol_detected": false
+      }
+    },
+    {
+      "ts": "2025-12-18T09:23:10.706813",
+      "type": "alert",
+      "payload": {
+        "ear": 0.175804038786776,
+        "mar": 1.1844918598947833,
+        "perclos": 0.26666666666666666,
+        "drowsy_score": 0.13333333333333333,
+        "drowsy": false,
+        "yawn": true,
+        "blink": true,
+        "alcohol_detected": false
+      }
+    },
+    {
+      "ts": "2025-12-18T09:23:11.756408",
+      "type": "alert",
+      "payload": {
+        "ear": 0.07839650239798973,
+        "mar": 1.014252878081359,
+        "perclos": 0.26666666666666666,
+        "drowsy_score": 0.13333333333333333,
+        "drowsy": false,
+        "yawn": true,
+        "blink": true,
+        "alcohol_detected": false
+      }
+    },
+    {
+      "ts": "2025-12-18T09:23:12.805265",
+      "type": "alert",
+      "payload": {
+        "ear": 0.07108681988573085,
+        "mar": 0.9918377327133464,
+        "perclos": 0.26666666666666666,
+        "drowsy_score": 0.13333333333333333,
+        "drowsy": false,
+        "yawn": true,
+        "blink": true,
+        "alcohol_detected": false
+      }
+    },
+    {
+      "ts": "2025-12-18T09:23:13.855744",
+      "type": "alert",
+      "payload": {
+        "ear": 0.07717504933744888,
+        "mar": 1.093395844035047,
+        "perclos": 0.26666666666666666,
+        "drowsy_score": 0.13333333333333333,
+        "drowsy": false,
+        "yawn": true,
+        "blink": true,
+        "alcohol_detected": false
+      }
+    },
+    {
+      "ts": "2025-12-18T09:23:18.045713",
+      "type": "alert",
+      "payload": {
+        "ear": 0.25196988761800543,
+        "mar": 0.6043776898631127,
+        "perclos": 0.0,
+        "drowsy_score": 0.0,
+        "drowsy": false,
+        "yawn": true,
+        "blink": false,
+        "alcohol_detected": false
+      }
+    },
+    {
+      "ts": "2025-12-18T09:23:19.095602",
+      "type": "alert",
+      "payload": {
+        "ear": 0.2409551296287123,
+        "mar": 0.7085419319743556,
+        "perclos": 0.0,
+        "drowsy_score": 0.0,
+        "drowsy": false,
+        "yawn": true,
+        "blink": false,
+        "alcohol_detected": false
+      }
+    },
+    {
+      "ts": "2025-12-18T09:23:20.221297",
+      "type": "alert",
+      "payload": {
+        "ear": 0.21941923929899965,
+        "mar": 0.7433319822397016,
+        "perclos": 0.0,
+        "drowsy_score": 0.0,
+        "drowsy": false,
+        "yawn": true,
+        "blink": false,
+        "alcohol_detected": false
+      }
+    },
+    {
+      "ts": "2025-12-18T09:23:21.273244",
+      "type": "alert",
+      "payload": {
+        "ear": 0.17293092211889244,
+        "mar": 0.9133527243087883,
+        "perclos": 0.03333333333333333,
+        "drowsy_score": 0.016666666666666666,
+        "drowsy": false,
+        "yawn": true,
+        "blink": true,
+        "alcohol_detected": false
+      }
+    },
+    {
+      "ts": "2025-12-18T09:23:22.323082",
+      "type": "alert",
+      "payload": {
+        "ear": 0.15765507174297214,
+        "mar": 1.2014109373056714,
+        "perclos": 0.06666666666666667,
+        "drowsy_score": 0.03333333333333333,
+        "drowsy": false,
+        "yawn": true,
+        "blink": true,
+        "alcohol_detected": false
+      }
+    },
+    {
+      "ts": "2025-12-18T09:23:23.374350",
+      "type": "alert",
+      "payload": {
+        "ear": 0.18859473287924003,
+        "mar": 1.1449643536563883,
+        "perclos": 0.06666666666666667,
+        "drowsy_score": 0.03333333333333333,
+        "drowsy": false,
+        "yawn": true,
+        "blink": false,
+        "alcohol_detected": false
+      }
+    }
+  ]
+}

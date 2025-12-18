@@ -1,0 +1,50 @@
+{
+  "session_id": "DRIVER_20251218_091922",
+  "driver_id": "DRIVER_001",
+  "started_at": "2025-12-18T09:19:22.801523",
+  "active": true,
+  "events": [
+    {
+      "ts": "2025-12-18T09:19:30.191313",
+      "type": "alert",
+      "payload": {
+        "ear": 0.18771227064471227,
+        "mar": 0.010586679254014434,
+        "perclos": 0.375,
+        "drowsy_score": 1.1875,
+        "drowsy": true,
+        "yawn": false,
+        "blink": true,
+        "alcohol_detected": false
+      }
+    },
+    {
+      "ts": "2025-12-18T09:19:32.049034",
+      "type": "alert",
+      "payload": {
+        "ear": 0.210074552203569,
+        "mar": 0.02946155011217022,
+        "perclos": 0.4117647058823529,
+        "drowsy_score": 1.2058823529411764,
+        "drowsy": true,
+        "yawn": false,
+        "blink": true,
+        "alcohol_detected": false
+      }
+    },
+    {
+      "ts": "2025-12-18T09:19:33.502445",
+      "type": "alert",
+      "payload": {
+        "ear": 0.210341109404159,
+        "mar": 0.01595036011112206,
+        "perclos": 0.4444444444444444,
+        "drowsy_score": 1.2222222222222223,
+        "drowsy": true,
+        "yawn": false,
+        "blink": true,
+        "alcohol_detected": false
+      }
+    }
+  ]
+}

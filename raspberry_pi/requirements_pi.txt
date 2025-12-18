@@ -1,0 +1,21 @@
+# Core CV / ML
+opencv-python-headless==4.10.0.82
+mediapipe==0.10.14
+numpy>=1.24.0
+scipy>=1.10.0
+
+# Logging / utils
+loguru>=0.7.0
+python-dotenv>=1.0.0
+
+# Communication
+websocket-client>=1.8.0
+requests>=2.32.0
+
+# TFLite runtime (lightweight) — choose one of the below for your Pi arch
+tflite-runtime==2.14.0; platform_machine == "aarch64"
+tflite-runtime==2.14.0; platform_machine == "armv7l"
+
+# Optional fallback (heavier)
+# tensorflow==2.14.0
+

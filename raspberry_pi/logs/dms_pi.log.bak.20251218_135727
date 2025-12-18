@@ -1,0 +1,11 @@
+2025-12-18 13:55:56.924 | INFO     | __main__:_configure_logging:25 - Logging initialized at /home/yash/Downloads/DMS_RASP/raspberry_pi/logs/dms_pi.log
+2025-12-18 13:55:56.925 | INFO     | hardware_controller:__init__:37 - HardwareController in simulation mode (GPIO unavailable).
+2025-12-18 13:55:56.949 | WARNING  | detection:_load_interpreter:49 - TFLite model not found at /home/yash/Downloads/DMS_RASP/raspberry_pi/models/drowsiness_model.tflite; falling back to heuristic scores.
+2025-12-18 13:55:56.954 | INFO     | session_manager:start:32 - Session started: DRIVER_20251218_082556 for driver DRIVER_001
+2025-12-18 13:55:57.131 | INFO     | __main__:_init_camera:142 - Camera initialized: 640x480 @ 30fps
+2025-12-18 13:56:26.975 | ERROR    | ws_client:_on_error:44 - WebSocket error: timed out
+2025-12-18 13:56:26.976 | WARNING  | ws_client:_on_close:48 - WebSocket closed: None None
+2025-12-18 13:56:26.976 | INFO     | ws_client:_runner:81 - Reconnecting WebSocket in 5.0s...
+2025-12-18 13:57:02.001 | ERROR    | ws_client:_on_error:44 - WebSocket error: timed out
+2025-12-18 13:57:02.002 | WARNING  | ws_client:_on_close:48 - WebSocket closed: None None
+2025-12-18 13:57:02.002 | INFO     | ws_client:_runner:81 - Reconnecting WebSocket in 5.0s...

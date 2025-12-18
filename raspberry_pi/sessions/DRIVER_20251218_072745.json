@@ -1,0 +1,92 @@
+{
+  "session_id": "DRIVER_20251218_072745",
+  "driver_id": "DRIVER_001",
+  "started_at": "2025-12-18T07:27:45.750232",
+  "active": true,
+  "events": [
+    {
+      "ts": "2025-12-18T07:29:09.293086",
+      "type": "alert",
+      "payload": {
+        "ear": 0.18871567229711622,
+        "mar": 0.017677434535104817,
+        "perclos": 1.0,
+        "drowsy_score": 1.5,
+        "drowsy": true,
+        "yawn": false,
+        "blink": true,
+        "alcohol_detected": false
+      }
+    },
+    {
+      "ts": "2025-12-18T07:29:09.831032",
+      "type": "alert",
+      "payload": {
+        "ear": 0.21211685692031232,
+        "mar": 0.03431326308765009,
+        "perclos": 1.0,
+        "drowsy_score": 1.5,
+        "drowsy": true,
+        "yawn": false,
+        "blink": true,
+        "alcohol_detected": false
+      }
+    },
+    {
+      "ts": "2025-12-18T07:29:10.392303",
+      "type": "alert",
+      "payload": {
+        "ear": 0.2402779464230892,
+        "mar": 0.006895905070962042,
+        "perclos": 1.0,
+        "drowsy_score": 1.5,
+        "drowsy": true,
+        "yawn": false,
+        "blink": true,
+        "alcohol_detected": false
+      }
+    },
+    {
+      "ts": "2025-12-18T07:29:10.960458",
+      "type": "alert",
+      "payload": {
+        "ear": 0.24394527040115413,
+        "mar": 0.1487703182643558,
+        "perclos": 1.0,
+        "drowsy_score": 1.5,
+        "drowsy": true,
+        "yawn": false,
+        "blink": true,
+        "alcohol_detected": false
+      }
+    },
+    {
+      "ts": "2025-12-18T07:29:23.260310",
+      "type": "alert",
+      "payload": {
+        "ear": 0.30838401093375906,
+        "mar": 0.011971636583031773,
+        "perclos": 0.8,
+        "drowsy_score": 1.4,
+        "drowsy": true,
+        "yawn": false,
+        "blink": false,
+        "alcohol_detected": false
+      }
+    },
+    {
+      "ts": "2025-12-18T07:29:23.911576",
+      "type": "alert",
+      "payload": {
+        "ear": 0.20113055605164923,
+        "mar": 0.022131433300090746,
+        "perclos": 0.8333333333333334,
+        "drowsy_score": 1.4166666666666667,
+        "drowsy": true,
+        "yawn": false,
+        "blink": true,
+        "alcohol_detected": false
+      }
+    }
+  ]
+}
