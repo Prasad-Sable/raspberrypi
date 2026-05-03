@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Virtual environments (never commit)
+venv/
+.venv/
+raspberry_pi/venv/
+
+# Local / runtime (never commit)
+raspberry_pi/logs/
+raspberry_pi/sessions/
+*.log
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
