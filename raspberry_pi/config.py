@@ -1,5 +1,14 @@
 from pathlib import Path
+from urllib.parse import quote
 import os
+
+
+def _ws_url_with_token(url: str, token):
+    """Append ?token= / &token= for backends that expect PI_AUTH_TOKEN as query param."""
+    if not token or "token=" in url:
+        return url
+    sep = "&" if "?" in url else "?"
+    return f"{url}{sep}token={quote(token, safe='')}"
 
 # Base paths
 BASE_DIR = Path(__file__).resolve().parent
@@ -23,18 +32,34 @@ FRAME_SEND_RATE_HZ = float(os.getenv("FRAME_SEND_RATE_HZ", "20"))  # Dashboard f
 # Hardware GPIO (BCM numbering)
 BUZZER_PIN = int(os.getenv("BUZZER_PIN", "18"))  # GPIO18 = Physical Pin 12
 MQ3_PIN = int(os.getenv("MQ3_PIN", "27"))
-BUZZER_ENABLED = os.getenv("BUZZER_ENABLED", "False").lower() == "true"  # Buzzer disabled
+BUZZER_ENABLED = os.getenv("BUZZER_ENABLED", "True").lower() == "true"  # Buzzer disabled
 BUZZER_DURATION = float(os.getenv("BUZZER_DURATION", "0.5"))
 MQ3_ENABLED = os.getenv("MQ3_ENABLED", "True").lower() == "true"  # Alcohol detection enabled
 BUZZER_ON_SEVERE = os.getenv("BUZZER_ON_SEVERE", "True").lower() == "true"
 BUZZER_ON_MODERATE = os.getenv("BUZZER_ON_MODERATE", "True").lower() == "true"
 BUZZER_ON_MILD = os.getenv("BUZZER_ON_MILD", "False").lower() == "true"
 BUZZER_ON_DISTRACTION = os.getenv("BUZZER_ON_DISTRACTION", "True").lower() == "true"
+# --- Pi → PC (backend PI_INBOUND=true): Pi opens ws://PC_IP:port/ws/stream ---
+# Alternative: set full SERVER_URL. Optional secret: AUTH_TOKEN or PI_AUTH_TOKEN
+# (matches PC env PI_AUTH_TOKEN); sent as ?token=... and Authorization: Bearer.
+# Legacy PC → Pi (8765) uses the backend without PI_INBOUND; this client targets Pi → PC.
+PC_IP = os.getenv("PC_IP") or os.getenv("DMS_SERVER_HOST", "192.168.0.177")
+BACKEND_PORT = os.getenv("DMS_SERVER_PORT", os.getenv("BACKEND_PORT", "8000"))
+_stream = (os.getenv("STREAM_PATH", "/ws/stream") or "/ws/stream").strip()
+STREAM_PATH = _stream if _stream.startswith("/") else f"/{_stream}"
+AUTH_TOKEN = os.getenv("AUTH_TOKEN") or os.getenv("PI_AUTH_TOKEN")
 
-# Server integration
-SERVER_URL = "ws://192.168.0.177:8000/ws/stream"
-API_URL = "http://192.168.0.177:8000/api"
-AUTH_TOKEN = os.getenv("AUTH_TOKEN")  # Optional bearer token
+_server_url = (os.getenv("SERVER_URL") or "").strip()
+if _server_url:
+    SERVER_URL = _ws_url_with_token(_server_url, AUTH_TOKEN)
+else:
+    SERVER_URL = _ws_url_with_token(
+        f"ws://{PC_IP}:{BACKEND_PORT}{STREAM_PATH}",
+        AUTH_TOKEN,
+    )
+
+_api_url = (os.getenv("API_URL") or "").strip()
+API_URL = _api_url or f"http://{PC_IP}:{BACKEND_PORT}/api"
 WS_RECONNECT_DELAY = int(os.getenv("WS_RECONNECT_DELAY", "5"))
 WS_MAX_RETRIES = int(os.getenv("WS_MAX_RETRIES", "10"))
 WS_TIMEOUT = int(os.getenv("WS_TIMEOUT", "30"))
